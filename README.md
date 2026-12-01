@@ -10,7 +10,7 @@ Everything carries the Qasimha identity: the official logotype (the coral «قس
 colours and, when the font files are hosted beside the bundle, the Outreque / Zanjabeel typefaces.
 One script, zero runtime dependencies, Shadow DOM isolation, no cookies, no storage, no tracking.
 
-Using Angular or React? `@qasimha/angular` and `@qasimha/react` load this script for you (their
+Using Angular or React? `@qasimha/angular-sdk` and `@qasimha/react-sdk` load this script for you (their
 `widget: { scriptUrl, integrity }` option); you still host the file as described below.
 
 ## Minimum setup
